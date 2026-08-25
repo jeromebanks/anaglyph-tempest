@@ -18,5 +18,15 @@
     "puppeteer": "^23.11.1",
     "vite": "^6.4.3"
   },
-  "description": "Tempest-style tunnel shooter with red/cyan anaglyph stereo rendering"
+  "description": "Tempest-style tunnel shooter with red/cyan anaglyph stereo rendering",
+  "repository": {
+    "url": "https://github.com/jeromebanks/anaglyph-tempest.git"
+  },
+  "homepage": "https://github.com/jeromebanks/anaglyph-tempest#readme",
+  "bugs": {
+    "url": "https://github.com/jeromebanks/anaglyph-tempest/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
 }
