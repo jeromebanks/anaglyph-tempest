@@ -1,0 +1,22 @@
+{
+  "name": "anaglyph-tempest",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test/smoke.test.mjs && node test/browser.test.mjs && node test/controls.test.mjs && node test/warp.test.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "soak": "node test/visual.test.mjs /tmp/opencode/tempest 30"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0",
+    "puppeteer": "^23.11.1",
+    "vite": "^6.4.3"
+  },
+  "description": "Tempest-style tunnel shooter with red/cyan anaglyph stereo rendering"
+}
